@@ -1,38 +1,35 @@
 # Tını
 
 [![Android](https://github.com/batuhanomerer/Sesim/actions/workflows/android.yml/badge.svg)](https://github.com/batuhanomerer/Sesim/actions/workflows/android.yml)
-[![iPhone](https://github.com/batuhanomerer/Sesim/actions/workflows/ios.yml/badge.svg)](https://github.com/batuhanomerer/Sesim/actions/workflows/ios.yml)
 
-Record your own voice and turn a Turkish or English script into a 24 kHz WAV. Tını runs locally on Windows, Android and iPhone. The interface is in Turkish. A new library starts empty. The repository keeps its original Sesim address so existing links continue to work.
+Record your own voice and turn a Turkish or English script into a 24 kHz WAV. Tını runs locally on Windows and Android. The interface is in Turkish. A new library starts empty. The repository keeps its original Sesim address so existing links continue to work.
 
 ![Tını studio with an empty library](docs/windows.png)
 
 <p align="center">
   <img src="docs/Android.png" height="500" alt="Android emulator, empty voice library">
-  &nbsp;&nbsp;
-  <img src="docs/iPhone.png" height="500" alt="iPhone simulator, empty voice library">
 </p>
 
-Both mobile first-launch checks use empty profiles. They check startup and the interface. They do not exercise microphone capture or full synthesis on a physical device.
+The Android emulator test opens an empty profile and checks the recording interface. Microphone capture and speech generation on a physical phone still need verification.
 
 ## Kısa kullanım
 
 1. **Ses profilim** bölümünde okuma dilini ve hedefini seç. 8, 16, 32 ve 64 hedefleri ilerlemeyi gösterir. Herhangi bir hedefi seçtiğinde eski kayıtların korunur. İlk kayıtla deneyebilirsin.
 2. Mikrofonu aynı uzaklıkta tut. **Kayda başla** ile bir metni doğal hızında oku. Durdur, dinle ve yalnızca kendi sesini onayla. Farklı cümleler kullan. Bozuk, çok kısık veya gürültülü kayıtları silip yenile.
 3. **Metni seslendir** bölümüne bir cümle yaz. İstersen saniye cinsinden süre gir veya doğal hız için boş bırak. **Sesimle oku** düğmesine bas. Her okumada tüm kayıtlar kullanılır.
-4. Telefonda ilk okuma için Wi-Fi ve yaklaşık 1,56 GB model indirmesi gerekir. İndirmeden sonra ağ veya bilgisayar bağlantısı gerekmez. Uygulamayı işlem sırasında ön planda tut. Sonucu yeni bir okumadan önce **WAV kaydet** veya paylaş düğmesiyle sakla.
+4. Telefonda ilk okuma için Wi-Fi ve yaklaşık 1,56 GB model indirmesi gerekir. İndirmeden sonra ağ veya bilgisayar bağlantısı gerekmez. Uygulamayı işlem sırasında ön planda tut. Sonucu yeni bir okumadan önce **WAV kaydet** düğmesiyle sakla.
 
 ## What each app does
 
-| Feature | Windows | Android and iPhone |
+| Feature | Windows | Android APK |
 | --- | --- | --- |
-| Native interface | Qt / PySide6 | Kotlin / SwiftUI |
+| Native interface | Qt / PySide6 | Kotlin |
 | Microphone and local speaker profile | 1–64 takes | 1–64 takes |
 | English and Turkish | Independent input and output language | Choose the language before recording or reading |
 | Duration and emphasis | FFmpeg tempo and pause adjustment | Waveform overlap and alignment, 75–135% of generated duration |
 | Pronunciation | Optional English recognition check and retries | Write numbers, abbreviations and symbols as spoken words |
 | Optional English adapter training | Python command below | Uses the local recording profile |
-| Output library | WAV history, sample import and dataset ZIP export | Last WAV, export or share before the next render |
+| Output library | WAV history, sample import and dataset ZIP export | Latest WAV, save before the next render |
 
 Models can take minutes to load or generate audio, especially on phones. Start with a short sentence. Older devices may run out of memory. Review each result before sharing it, especially proper names, numbers and pronunciation. Different devices have separate libraries. There is no automatic sync.
 
@@ -40,7 +37,7 @@ Models can take minutes to load or generate audio, especially on phones. Start w
 
 If you have the Windows ZIP, extract the entire folder and launch **Tini.exe** beside **_internal**. Click **Modelleri indir** on a fresh computer. The portable app includes its Python runtime. The initial public model download is about 1.7 GB.
 
-To run from source, install 64-bit Python 3.12 with the Python launcher, extract the project, then run **Kur.cmd** once and **Baslat.cmd** to open the desktop app. The original browser version remains available separately through `python studio.py` in the virtual environment. The desktop app opens no server.
+To run from source, install 64-bit Python 3.12 with the Python launcher, extract the project, then run **Kur.cmd** once and **Baslat.cmd** to open the desktop app. The desktop app opens no server.
 
 To package from source, activate the same virtual environment and run `python -m pip install pyinstaller` followed by `python package_windows.py`. Distribute the entire `dist/Tini` directory. Keep recordings, model weights and private adapters outside the distribution.
 
@@ -56,12 +53,6 @@ gradle -p mobile/android :app:assembleDebug
 ```
 
 The APK is in `mobile/android/app/build/outputs/apk/debug`. The separate emulator test builds an x86_64 variant in the disposable CI workspace.
-
-## iPhone
-
-The [iOS workflow](https://github.com/batuhanomerer/Sesim/actions/workflows/ios.yml) produces an **unsigned** iPhone archive. Installation on a physical device requires Apple signing. The studio can run independently of a computer after installation. The project targets iOS 16 or later.
-
-On a Mac with Xcode and Python 3.10+, install XcodeGen with `brew install xcodegen` and run `bash mobile/ios/build.sh` from the repository root. Open `mobile/ios/Tini.xcodeproj`, choose your development team in Signing & Capabilities, select a unique bundle identifier and run on the iPhone. The simulator check uses a fresh device and opens the studio without microphone input.
 
 ## How the voice profile works
 
