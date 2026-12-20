@@ -1,0 +1,20 @@
+# Deny by default. Only intentionally reviewed source files belong in this repository.
+*
+!/.gitignore
+!/README.md
+!/Kur.cmd
+!/Baslat.cmd
+!/requirements.txt
+!/models.json
+!/Chatterbox-LICENSE.txt
+!/locations.py
+!/setup_models.py
+!/studio.py
+!/reading.py
+!/voice.py
+!/app.js
+!/index.html
+!/sesim.svg
+!/Okuma-Metinleri.txt
+!/train.py
+!/test_sesim.py

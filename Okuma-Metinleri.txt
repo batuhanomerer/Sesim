@@ -1,0 +1,66 @@
+SESİM   /   Okuma metinleri
+
+İlk deneme için bir metin yeterli. Diğerlerini veri setini genişletmek için kullanabilirsin.
+Her metni ayrı kaydet. Başta ve sonda kısa bir nefes payı bırak. Okuduklarını daha sonra yazıyla karşılaştır.
+
+TÜRKÇE
+
+01  Bugün hava biraz serin. Pencereyi açtım, derin bir nefes aldım ve güne güzel bir kahveyle başladım.
+
+02  Çantamı kapının yanına bırakmıştım. Şimdi düşünüyorum da anahtarlarımı dün akşam hangi cebime koydum acaba?
+
+03  Yağmur dindiğinde gökyüzünde ince bir ışık belirdi. Islak kaldırımlarda yürüyen insanların gölgeleri uzuyordu.
+
+04  Biraz daha bekleyelim mi, yoksa hemen çıkalım mı? Eğer şimdi gidersek gün batımını kaçırmayız.
+
+05  Bugün ilk kez kendi yaptığım uygulamayı çalıştırdım. Sonucu görünce gerçekten çok sevindim!
+
+06  Sabah dokuzu çeyrek geçe buluşalım. On bir buçuktaki trene yetişmek için bol bol zamanımız olur.
+
+07  Bir sinyali anlamanın birkaç yolu var. Önce zamana göre nasıl değiştiğine, sonra da hangi frekansları içerdiğine bakabiliriz.
+
+08  Rüzgâr güçlenince küçük tekne kıyıya doğru döndü. Balıkçılar ağlarını toplarken uzaktaki deniz feneri yandı.
+
+09  Hayır, onu demek istemedim. Sadece konuyu başından dinlersek birlikte daha iyi bir çözüm bulabiliriz diye düşündüm.
+
+10  Eski bir fotoğraf buldum. Bahçedeki kiraz ağacının altında dedemle oturmuş, gülerek kameraya bakıyoruz.
+
+11  Kütüphanenin üçüncü katında sessiz bir köşe var. Ne zaman çalışmak istesem dizüstü bilgisayarımı alıp oraya giderim.
+
+12  Bu kaydı dinlerken küçük ayrıntılara dikkat et. Bazı sözcükleri uzatıyorum, bazılarınıysa neredeyse hiç durmadan söylüyorum.
+
+ENGLISH
+
+01  This morning I opened the window and listened to the city waking up. For a moment, the whole street was quiet.
+
+02  Could you give me a minute? I want to check the directions before we take the next turn.
+
+03  The first time I tried this experiment, I had no idea what to expect. The result was a pleasant surprise.
+
+04  Every sound tells us something. With a microphone and a few lines of code, we can see how it changes over time.
+
+05  The train leaves at half past seven. If we walk a little faster, we might still have time for breakfast.
+
+06  I found a little bookshop near the river. The owner told me that the building used to be a cinema.
+
+07  What makes a good recording? I usually start by closing the door and turning off anything that makes a steady noise.
+
+08  That was wonderful! I wish you could have seen the look on his face when the lights came back on.
+
+İNGİLİZCE EK OKUMALAR   /   İSTEĞE BAĞLI
+
+09  The loud cough surprised me, but the quieter sound was the one that triggered the alarm.
+
+10  When the score crosses the threshold, the phone stops listening and plays a short warning.
+
+11  Can you see the difference between the two signals? Look closely at the shape of the waveform.
+
+12  The strongest peak appears at two hundred and forty-three hertz, just inside the shaded area.
+
+13  Each window lasts one second. The next one begins four hundred milliseconds later.
+
+14  We changed the background noise and repeated the experiment with the same group of people.
+
+15  The first result was encouraging. Still, I wanted to understand why the second test was different.
+
+16  If you listen carefully, you can hear a short breath just before the room goes quiet again.
