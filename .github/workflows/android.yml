@@ -24,7 +24,7 @@ jobs:
           cache-disabled: true
       - name: Build the ARM64 APK
         run: |
-          sdkmanager 'platforms;android-35' 'build-tools;35.0.0' 'ndk;27.2.12479018'
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" 'platforms;android-35' 'build-tools;35.0.0' 'ndk;27.2.12479018'
           python3 mobile/prepare.py --ndk "$ANDROID_HOME/ndk/27.2.12479018"
           gradle -p mobile/android :app:assembleDebug
           cp mobile/android/app/build/outputs/apk/debug/app-debug.apk Tini-Android-arm64.apk
