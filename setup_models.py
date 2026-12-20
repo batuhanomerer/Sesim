@@ -36,10 +36,10 @@ def fetch(path, item):
                 raise
             time.sleep(1+n)
 
-def prepare():
+def prepare(report=print):
     manifest = json.loads((ROOT/"models.json").read_text(encoding="utf8"))
     for i,(name,item) in enumerate(manifest.items(),1):
-        print(f"[{i}/{len(manifest)}] {name}",flush=True)
+        report(f"[{i}/{len(manifest)}] {name}")
         fetch(CACHE/name,item)
     graph = onnx.load(MODEL/"language_model_q4.onnx", load_external_data=False)
     hidden = graph.graph.node[-1].input[0]
@@ -48,7 +48,7 @@ def prepare():
     tmp = MODEL/"language_features.onnx.tmp"
     tmp.write_bytes(graph.SerializeToString())
     tmp.replace(MODEL/"language_features.onnx")
-    print("Ready. Run studio.py to start Sesim.")
+    report("Tını hazır.")
 
 if __name__ == "__main__":
     prepare()

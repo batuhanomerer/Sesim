@@ -33,7 +33,19 @@ def extract(s, samples, text, profile):
     past = {k:np.empty((1,16,0,64),dtype='f') for k in s.keys}
     logits,hidden = s.lm.run(['logits',s.out_names[-1]],dict(inputs_embeds=inputs,
                    attention_mask=np.ones((1,inputs.shape[1]),'int64'),**past))
-    return hidden[0,-len(label)-1:-1].copy(), logits[0,-len(label)-1:-1].copy(), label
+    return compress(hidden[0,-len(label)-1:-1],logits[0,-len(label)-1:-1],label)
+
+
+def compress(hidden,logits,labels):
+    """Keep only the candidates used by the loss, one recording at a time."""
+    import torch as t
+    scores=t.from_numpy(logits).float()
+    targets=t.from_numpy(labels).long()
+    ids=scores.topk(128,dim=-1).indices
+    missing=(ids!=targets[:,None]).all(1)
+    ids[missing,-1]=targets[missing]
+    index=(ids==targets[:,None]).long().argmax(1)
+    return t.from_numpy(hidden.copy()),scores.gather(1,ids),ids,index,scores.shape[1]
 
 
 def train(examples,steps=6):
@@ -41,29 +53,28 @@ def train(examples,steps=6):
     import torch.nn.functional as fn
     t.set_num_threads(min(5,os.cpu_count() or 1))
     t.manual_seed(241)
-    h,logits,targets = [t.from_numpy(np.concatenate(col)) for col in zip(*examples)]
-    h = fn.normalize(h.float(),dim=1)*32
-    logits,targets = logits.float(),targets.long()
-    vocab = logits.shape[1]
-    candidates = logits.topk(128,dim=-1).indices
-    missing = (candidates!=targets[:,None]).all(1)
-    candidates[missing,-1] = targets[missing]
-    target_index = (candidates==targets[:,None]).long().argmax(1)
-    prior = logits.gather(1,candidates)
-    weights = t.cat([t.full((len(y),),1./len(y)) for _,_,y in examples])/len(examples)
+    vocab=examples[0][-1]
+    h,prior,candidates,target_index=[t.cat(col) for col in zip(*(r[:4] for r in examples))]
+    h=fn.normalize(h.float(),dim=1)*32
+    weights=t.cat([t.full((len(r[0]),),1./len(r[0])) for r in examples])/len(examples)
     A = t.nn.Parameter(t.randn(h.shape[1],32)*.03125)
     B = t.nn.Parameter(t.zeros(32,vocab))
     opt = t.optim.AdamW([{'params':[A],'lr':.0003},{'params':[B],'lr':.0015}],weight_decay=.04)
     for step in range(steps):
         opt.zero_grad()
-        delta = (fn.dropout(h,.25,True)@A@B).gather(1,candidates)
-        scores = prior+delta
-        loss = fn.cross_entropy(scores,target_index,reduction='none')
-        reg = fn.kl_div(scores.log_softmax(1),prior.softmax(1),reduction='none').sum(1)
-        total = ((loss+.55*reg)*weights).sum()+.015*delta.square().mean()
-        if not t.isfinite(total):
-            raise ValueError("Training diverged. No changes saved.")
-        total.backward()
+        # Accumulate the original full-batch loss in bounded blocks.
+        total=t.zeros(())
+        for start in range(0,len(h),256):
+            sl=slice(start,start+256)
+            delta=(fn.dropout(h[sl],.25,True)@A@B).gather(1,candidates[sl])
+            scores=prior[sl]+delta
+            loss=fn.cross_entropy(scores,target_index[sl],reduction='none')
+            reg=fn.kl_div(scores.log_softmax(1),prior[sl].softmax(1),reduction='none').sum(1)
+            partial=((loss+.55*reg)*weights[sl]).sum()+.015*delta.square().sum()/prior.numel()
+            if not t.isfinite(partial):
+                raise ValueError("Training diverged. No changes saved.")
+            partial.backward()
+            total+=partial.detach()
         t.nn.utils.clip_grad_norm_([A,B],1.)
         opt.step()
         print(f"Step {step+1}/{steps}  loss {total.item():.4f}",flush=True)
@@ -78,7 +89,7 @@ def main():
     if any(r['duration']>20 for r in records):
         sys.exit("For training, use takes of 20 seconds or less.")
     if '--confirm' not in sys.argv:
-        sys.exit("Review your transcripts, close Sesim and run train.py --confirm to replace your local adapter.")
+        sys.exit("Review your transcripts, close Tını and run train.py --confirm to replace your local adapter.")
     import torch
     samples = [load_wav(refs/(r['id']+'.wav')) for r in records]
     keys = [hashlib.sha256(x.tobytes()).hexdigest() for x in samples]
@@ -90,6 +101,7 @@ def main():
     for i,(x,record) in enumerate(zip(samples,records),1):
         print(f"Encoding {i}/{len(samples)}",flush=True)
         examples.append(extract(s,x,record['text'],profile))
+    del s, samples, profile
     A,B=train(examples)
     dest=DATA/'KisiselModel'/'ses.npz'
     dest.parent.mkdir(parents=True,exist_ok=True)

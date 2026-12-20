@@ -6,3 +6,6 @@ tokenizers==0.22.2
 faster-whisper==1.2.1
 imageio-ffmpeg==0.6.0
 requests>=2.32,<3
+PySide6-Essentials>=6.8,<7
+sounddevice>=0.5,<1
+soundfile>=0.13,<1
