@@ -11,9 +11,20 @@ unzip -p ort.aar jni/x86_64/libonnxruntime.so > jniLibs/x86_64/libonnxruntime.so
 cd ../..
 gradle -p mobile/android :app:assembleDebug
 sdkmanager 'emulator' 'system-images;android-35;default;x86_64'
+export ANDROID_USER_HOME="$HOME/.android"
+export ANDROID_AVD_HOME="$ANDROID_USER_HOME/avd"
+mkdir -p "$ANDROID_AVD_HOME"
 echo no | avdmanager create avd -n tini -k 'system-images;android-35;default;x86_64' --force
+ini=$(find "$HOME" -name tini.ini -print -quit)
+test -n "$ini"
+export ANDROID_AVD_HOME="$(dirname "$ini")"
+cat "$ini"
+"$ANDROID_HOME/emulator/emulator" -list-avds
 sudo chown "$USER" /dev/kvm
-"$ANDROID_HOME/emulator/emulator" -avd tini -no-window -no-audio -no-snapshot -no-boot-anim -gpu swiftshader_indirect > /tmp/emu.log 2>&1 &
+"$ANDROID_HOME/emulator/emulator" -avd tini -no-window -no-audio -no-snapshot -no-boot-anim -gpu swiftshader > /tmp/emu.log 2>&1 &
+pid=$!
+sleep 4
+kill -0 "$pid" || { tail -40 /tmp/emu.log; exit 1; }
 trap 'adb emu kill || true' EXIT
 timeout 240 bash -c 'until adb shell getprop sys.boot_completed 2>/dev/null | grep -q 1; do sleep 3; done' || { tail -40 /tmp/emu.log; exit 1; }
 adb shell input keyevent 82
