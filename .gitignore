@@ -55,3 +55,5 @@
 !/mobile/android/app/src/main/res/drawable/
 !/mobile/android/app/src/main/res/drawable/icon.xml
 !/.gitattributes
+!/mobile/ios/icon.py
+!/mobile/ios/smoke.sh

@@ -23,3 +23,9 @@ jobs:
           name: Tini-iPhone-unsigned
           path: mobile/build/Tini-unsigned.ipa
           if-no-files-found: error
+      - run: bash mobile/ios/smoke.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Tini-iPhone-preview
+          path: mobile/build/first-launch.png
+          if-no-files-found: error

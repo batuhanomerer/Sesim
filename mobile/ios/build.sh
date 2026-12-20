@@ -2,6 +2,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 python3 ../prepare.py
+python3 icon.py
 cd ../build
 if [[ ! -f ort.nupkg ]]; then
   curl -fLsS --retry 3 https://api.nuget.org/v3-flatcontainer/microsoft.ml.onnxruntime/1.23.2/microsoft.ml.onnxruntime.1.23.2.nupkg -o ort.nupkg
