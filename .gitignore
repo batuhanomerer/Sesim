@@ -57,3 +57,5 @@
 !/.gitattributes
 !/mobile/ios/icon.py
 !/mobile/ios/smoke.sh
+!/.github/workflows/android.yml
+!/mobile/android/smoke.sh
