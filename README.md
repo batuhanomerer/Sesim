@@ -7,6 +7,14 @@ Record your own voice and turn a Turkish or English script into a 24 kHz WAV. T�
 
 ![Tını studio with an empty library](docs/windows.png)
 
+<p align="center">
+  <img src="docs/Android.png" height="500" alt="Android emulator, empty voice library">
+  &nbsp;&nbsp;
+  <img src="docs/iPhone.png" height="500" alt="iPhone simulator, empty voice library">
+</p>
+
+Both mobile first-launch checks use empty profiles. They check startup and the interface. They do not exercise microphone capture or full synthesis on a physical device.
+
 ## Kısa kullanım
 
 1. **Ses profilim** bölümünde okuma dilini ve hedefini seç. 8, 16, 32 ve 64 hedefleri ilerlemeyi gösterir. Herhangi bir hedefi seçtiğinde eski kayıtların korunur. İlk kayıtla deneyebilirsin.
