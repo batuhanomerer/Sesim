@@ -110,7 +110,7 @@ def action(path,b):
     if len(t)>1500:raise ValueError('En fazla 1500 karakter kullan.')
     if path=='/ref':
         if b.get('own_voice') is not True:raise ValueError('Yalnızca kendi sesini kaydet ve onayla.')
-        if len(entries(refs))>=32:raise ValueError('Profilde en fazla 32 kayıt olabilir.')
+        if len(entries(refs))>=64:raise ValueError('Profilde en fazla 64 kayıt olabilir.')
         if job.get('active'):raise ValueError('Seslendirme tamamlandıktan sonra kayıt ekleyebilirsin.')
         raw=base64.b64decode(b['pcm'],validate=True)
         if not RATE*2*3<=len(raw)<=RATE*2*30:raise ValueError('3 ile 30 saniye arasında ses kaydı gerekli.')
@@ -148,7 +148,7 @@ def action(path,b):
             # The dropdown is for listening and editing only. Even an older UI sending
             # a selected id uses every saved recording in the personal library.
             profile=[r['id'] for r in reversed(entries(refs))]
-            if len(profile)>32:raise ValueError('Bir profilde en fazla 32 kayıt kullanılabilir.')
+            if len(profile)>64:raise ValueError('Bir profilde en fazla 64 kayıt kullanılabilir.')
             if not profile:raise ValueError('Önce bir ses örneği kaydet.')
             if len(profile)!=len(list(refs.glob('*.json'))):
                 raise ValueError('Bir ses dosyasına ulaşılamadı. Kayıt klasörünü kontrol et.')

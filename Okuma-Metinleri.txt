@@ -1,7 +1,5 @@
-SESİM   /   Okuma metinleri
-
-İlk deneme için bir metin yeterli. Diğerlerini veri setini genişletmek için kullanabilirsin.
-Her metni ayrı kaydet. Başta ve sonda kısa bir nefes payı bırak. Okuduklarını daha sonra yazıyla karşılaştır.
+TINI   /   Okuma metinleri
+Her metni ayrı kaydet. Yalnızca kendi sesini kullan.
 
 TÜRKÇE
 
@@ -29,6 +27,111 @@ TÜRKÇE
 
 12  Bu kaydı dinlerken küçük ayrıntılara dikkat et. Bazı sözcükleri uzatıyorum, bazılarınıysa neredeyse hiç durmadan söylüyorum.
 
+13  Bu kutunun içinden neler çıktı, bir bilsen! Çocukken kaybettiğimi sandığım bütün oyuncaklar buradaymış.
+
+14  Fırının önünden geçerken taze ekmek kokusu geldi. Ben de eve dönmeden iki tane aldım.
+
+15  Bu akşamki gösteri kaçta başlayacak? Biletteki küçük yazıyı gözlüksüz seçemiyorum.
+
+16  Yüksek sesle konuşmana gerek yok. Buradan seni gayet net duyabiliyorum.
+
+17  Çayın yanına biraz limon ister misin? Şeker de masanın üstündeki küçük kavanozda.
+
+18  Güneş dağların arkasından yükselirken gölün üstündeki ince sis yavaşça dağıldı.
+
+19  Önce sağdaki düğmeye dokun. Mavi ışık yanınca kayda başlayabiliriz.
+
+20  Bütün öğleden sonramı bu bulmacaya ayırdım. Son sözcüğü sen bulabilir misin?
+
+21  Yolculuk boyunca müzik dinledik, pencereden dışarı baktık ve yeni şehirler keşfettik.
+
+22  Köprünün öbür ucuna vardığımızda birden yağmur başladı. İkimiz de sırılsıklam olduk!
+
+23  Kırmızı kalemi bulamadım. İşaretlemek istediğin yerleri kurşun kalemle çizeyim mi?
+
+24  Gözlerini bir an kapat ve odadaki en uzak sesi duymaya çalış. Nereden geliyor?
+
+25  Pazar sabahları bisikletle sahile inerim. Dönüşte de köşedeki küçük fırına uğrarım.
+
+26  Bu tarif dört kişilik. Altı kişi olacaksak malzemeleri yarı yarıya artırmalıyız.
+
+27  Yeni mikrofonu dün akşam denedim. Düşük frekansları beklediğimden daha iyi yakalıyor.
+
+28  Tam bir şey söyleyecektim ki telefon çaldı. Konuşmamız yarım kaldı.
+
+29  Yeşil otobüs birkaç dakika önce duraktan ayrıldı. Bir sonraki için burada bekleyelim.
+
+30  Ne kadar ilginç! Aynı hikâyeyi üç farklı kişiden dinledim ve üçü de başka türlü anlattı.
+
+31  İlkbaharda bahçeye küçük bir ağaç diktik. Şimdiden dallarında beyaz çiçekler açtı.
+
+32  Ekranı biraz büyütür müsün? Sağ alt köşedeki sayıları okumakta zorlanıyorum.
+
+33  Kuzeye doğru yürürsen eski saat kulesini göreceksin. Müze hemen yanındaki sarı bina.
+
+34  Kemanın ince sesiyle piyanonun kalın notaları birbirine karıştı. Salon bir anda sessizleşti.
+
+35  Sıcak çorbayı yavaşça karıştırırken üzerine bir tutam karabiber ve biraz nane ekledim.
+
+36  Bu sabah unuttuğum şey neydi? Tabii ya, kütüphaneye kitapları geri götürecektim!
+
+37  Toplantı başlamadan önce kısa bir deneme yapalım. Herkes sesimi duyabiliyor mu?
+
+38  Yüzme yarışında son birkaç metreye kadar başa baş gittiler. Seyirciler ayağa kalktı.
+
+39  Uzun bir aradan sonra yeniden yazmaya başladım. Günde bir sayfa bile bana iyi geliyor.
+
+40  Karanlıkta parlayan bu küçük noktalar yıldız mı, yoksa uzaktan geçen bir uçak mı?
+
+41  Masanın üstünde üç farklı kablo var. En kısa olanını bilgisayara bağlayalım.
+
+42  Sabah erkenden yola çıkmaya ne dersin? Böylece öğle sıcağına kalmadan oraya varırız.
+
+43  Bahçedeki kedi usulca yaklaştı, ayaklarımın dibine kıvrıldı ve mırıldanmaya başladı.
+
+44  Küçük bir değişiklik büyük bir fark yarattı. İki kaydı sırayla dinleyip karşılaştıralım.
+
+45  Kalabalığın arasından tanıdık bir ses duydum. Dönüp baktığımda eski bir arkadaşımı gördüm.
+
+46  Yarınki sınava hazırlanırken önce kolay soruları çözdüm, sonra zor olanlara geri döndüm.
+
+47  Kimse bu kadar hızlı bir dönüş beklemiyordu. Son saniyede atılan basket maçı değiştirdi.
+
+48  Çözümü bulduğumu sanmıştım ama bir ayrıntıyı atlamışım. Şu satırı birlikte inceleyelim.
+
+49  Gölgeler uzuyor, hava serinliyor. Sanırım artık eve dönme vakti geldi.
+
+50  Telefonu biraz daha uzağa bırakınca nefes sesleri azaldı. Farkı sen de duyuyor musun?
+
+51  Şimdi derin bir nefes al. Omuzlarını gevşet ve cümleyi rahat bir tempoda tekrar oku.
+
+52  Sessiz bir yerde kaydettiğimiz bu örnekte, kapının kapanışını bile duyabiliyoruz.
+
+53  Üçüncü çekmeceyi açınca rengârenk düğmelerle dolu eski bir teneke kutu buldum.
+
+54  İki dosyanın adları birbirine çok benziyor. En son hangisini kaydetmiştik, hatırlıyor musun?
+
+55  Dün gece elektrikler kesilince birkaç mum yaktık ve uzun uzun sohbet ettik.
+
+56  O kadar güzel kokuyor ki daha soğumasını bekleyemeyeceğim. Küçük bir dilim alabilir miyim?
+
+57  Gün boyunca tuttuğum notları bu akşam düzenleyip kısa bir özet hazırlayacağım.
+
+58  Aynı cümleyi bu kez biraz daha yavaş söyleyeceğim. Özellikle son kelimeye dikkat et.
+
+59  Bir fotoğraf bazen yıllar önce duyduğum bir şarkıyı bütün ayrıntılarıyla hatırlatıyor.
+
+60  Çantada su, harita ve bir el feneri var. Sence başka bir şeye ihtiyacımız olacak mı?
+
+61  İstasyondan gelen anonsu tam anlayamadım. Trenimiz hangi perondan kalkacakmış?
+
+62  Bu grafikte yatay eksen zamanı gösteriyor. En yüksek nokta yaklaşık beşinci saniyede.
+
+63  Her denemeden sonra kısa bir ara verdim. Böylece sesimi zorlamadan bütün metni okuyabildim.
+
+64  Son kayda geldik! Şimdi ilk örneği tekrar dinleyelim ve aradaki farkı birlikte değerlendirelim.
+
+
 ENGLISH
 
 01  This morning I opened the window and listened to the city waking up. For a moment, the whole street was quiet.
@@ -47,8 +150,6 @@ ENGLISH
 
 08  That was wonderful! I wish you could have seen the look on his face when the lights came back on.
 
-İNGİLİZCE EK OKUMALAR   /   İSTEĞE BAĞLI
-
 09  The loud cough surprised me, but the quieter sound was the one that triggered the alarm.
 
 10  When the score crosses the threshold, the phone stops listening and plays a short warning.
@@ -64,3 +165,99 @@ ENGLISH
 15  The first result was encouraging. Still, I wanted to understand why the second test was different.
 
 16  If you listen carefully, you can hear a short breath just before the room goes quiet again.
+
+17  Would you like a slice of lemon with your tea? The sugar is in the little jar on the table.
+
+18  As the sun rose over the hills, a thin layer of mist slowly lifted from the lake.
+
+19  Touch the button on the right first. When the blue light comes on, we can start recording.
+
+20  I spent the whole afternoon on this puzzle. Can you figure out the last word?
+
+21  We listened to music on the road, watched the scenery go by and discovered new towns.
+
+22  Just as we reached the far end of the bridge, it started pouring. We both got soaked!
+
+23  I couldn't find the red pen. Shall I underline those passages in pencil instead?
+
+24  Close your eyes for a moment and listen for the most distant sound in the room. Where is it coming from?
+
+25  On Sunday mornings I cycle down to the beach. On the way back I stop at a little bakery on the corner.
+
+26  This recipe serves four. If there are six of us, we should add half as much again.
+
+27  I tried the new microphone last night. It picks up low frequencies better than I expected.
+
+28  I was just about to say something when the phone rang and interrupted our conversation.
+
+29  The green bus left the stop a few minutes ago. Let's wait here for the next one.
+
+30  How strange! I heard the same story from three different people and each told it differently.
+
+31  We planted a small tree in the garden last spring. White flowers are already blooming on its branches.
+
+32  Could you zoom in a little? I'm having trouble reading the numbers in the bottom right corner.
+
+33  Walk north until you see the old clock tower. The museum is the yellow building right next to it.
+
+34  The high notes of the violin blended with the deep tones of the piano. The hall fell silent.
+
+35  I stirred the hot soup slowly and added a pinch of black pepper and some fresh mint.
+
+36  What was it I forgot this morning? Of course, I was going to return those books to the library!
+
+37  Let's do a quick sound check before the meeting begins. Can everyone hear me clearly?
+
+38  They swam side by side until the last few meters of the race. The crowd rose to its feet.
+
+39  After a long break I started writing again. Even a single page a day makes me feel better.
+
+40  Are those tiny points of light in the dark sky stars, or is that a plane flying in the distance?
+
+41  There are three different cables on the desk. Let's connect the shortest one to the computer.
+
+42  How about leaving early in the morning? That way we can get there before the midday heat.
+
+43  The cat in the garden crept closer, curled up at my feet and began to purr.
+
+44  A small change made a big difference. Let's listen to the recordings one at a time and compare them.
+
+45  I heard a familiar voice in the crowd. When I turned around, I saw an old friend.
+
+46  While studying for tomorrow's exam I worked through the easy questions first and came back to the harder ones.
+
+47  Nobody expected such a quick comeback. A basket in the final second changed the game.
+
+48  I thought I'd found the solution, but I missed one detail. Let's take a closer look at this line together.
+
+49  The shadows are getting longer and the air is turning cool. I think it's time to head home.
+
+50  Moving the phone a little farther away reduced the sound of my breathing. Can you hear the difference?
+
+51  Take a deep breath now. Relax your shoulders and read the sentence again at a comfortable pace.
+
+52  In this sample recorded in a quiet room, we can even hear the sound of the door closing.
+
+53  When I opened the third drawer, I found an old tin filled with colorful buttons.
+
+54  These two files have very similar names. Do you remember which one we saved most recently?
+
+55  When the power went out last night, we lit a few candles and talked for hours.
+
+56  It smells so good that I can hardly wait for it to cool. Could I have a little slice?
+
+57  This evening I'll organize the notes I took throughout the day and put together a short summary.
+
+58  This time I'll say the same sentence a little more slowly. Pay special attention to the last word.
+
+59  Sometimes a photograph brings back every detail of a song I heard many years ago.
+
+60  We have water, a map and a flashlight in the bag. Do you think we'll need anything else?
+
+61  I didn't quite catch the announcement at the station. Which platform does our train leave from?
+
+62  The horizontal axis on this graph shows time. The highest point is about five seconds in.
+
+63  I took a short break after each attempt. That allowed me to read the entire passage without straining my voice.
+
+64  We've reached the last recording! Let's listen to the first sample again and see what has changed.

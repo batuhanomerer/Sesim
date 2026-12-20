@@ -1,0 +1,38 @@
+name: Tini
+options:
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  Tini:
+    type: application
+    platform: iOS
+    sources:
+      - Tini
+      - ../core/speech.cpp
+      - ../core/speech.h
+      - path: ../build/Assets
+        type: folder
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: studio.tini.local
+        PRODUCT_NAME: Tini
+        MARKETING_VERSION: "2.0"
+        CURRENT_PROJECT_VERSION: 1
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: Tını
+        INFOPLIST_KEY_NSMicrophoneUsageDescription: "Kendi ses profilini oluşturmak için mikrofon kullanılır."
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        SWIFT_OBJC_BRIDGING_HEADER: Tini/Bridge.h
+        SWIFT_VERSION: "5.0"
+        CLANG_CXX_LANGUAGE_STANDARD: c++17
+        HEADER_SEARCH_PATHS: "$(inherited) $(SRCROOT)/../build/onnxruntime.xcframework/ios-arm64/onnxruntime.framework/Headers"
+        OTHER_LDFLAGS: "$(inherited) -lc++"
+    dependencies:
+      - framework: ../build/onnxruntime.xcframework
+        embed: false
+      - sdk: CoreML.framework
+      - sdk: Accelerate.framework
+    scheme:
+      gatherCoverageData: false

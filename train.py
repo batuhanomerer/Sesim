@@ -73,8 +73,8 @@ def train(examples,steps=6):
 def main():
     from studio import refs,entries
     records = [r for r in reversed(entries(refs)) if r['lang']=='en' and r['text'].strip()]
-    if not 2<=len(records)<=32:
-        sys.exit("Save 2 to 32 English recordings with accurate transcripts first.")
+    if not 2<=len(records)<=64:
+        sys.exit("Save 2 to 64 English recordings with accurate transcripts first.")
     if any(r['duration']>20 for r in records):
         sys.exit("For training, use takes of 20 seconds or less.")
     if '--confirm' not in sys.argv:

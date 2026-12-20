@@ -1,0 +1,25 @@
+name: Tini iOS
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['mobile/core/**','mobile/ios/**','mobile/prepare.py','models.json','prompts.json','.github/workflows/ios.yml']
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: macos-15
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: brew install xcodegen
+        env:
+          HOMEBREW_NO_AUTO_UPDATE: "1"
+      - run: bash mobile/ios/build.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Tini-iPhone-unsigned
+          path: mobile/build/Tini-unsigned.ipa
+          if-no-files-found: error

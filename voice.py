@@ -132,7 +132,7 @@ class Speaker:
             # slice from each reference instead of averaging discrete token IDs.
             _,codes,_,mel=windows[0]
             available=min(codes.shape[1],mel.shape[1]//2)
-            size=min(available,max(1,240//len(refs)))
+            size=min(available,max(1,240//len(refs)+int(j<240%len(refs))))
             energy=(data[:available*960]**2).reshape(-1,960).mean(axis=-1) if data.size>=available*960 else np.pad(data**2,(0,available*960-data.size)).reshape(-1,960).mean(axis=-1)
             start=int(np.argmax(np.convolve(np.sqrt(energy),np.ones(size),mode='valid')))
             excerpts.append((codes[:,start:start+size],mel[:,start*2:2*(start+size)]))
