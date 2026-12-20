@@ -25,6 +25,9 @@ jobs:
       - name: Build the ARM64 APK
         run: |
           "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" 'platforms;android-35' 'build-tools;35.0.0' 'ndk;27.2.12479018'
+          mkdir -p mobile/build
+          curl -fsSL --retry 2 "https://maven-central.storage-download.googleapis.com/maven2/com/microsoft/onnxruntime/onnxruntime-android/1.23.2/onnxruntime-android-1.23.2.aar" -o mobile/build/ort.aar --remove-on-error || true
+          # prepare.py verifies the archive digest or fetches it from Maven Central on cache miss.
           python3 mobile/prepare.py --ndk "$ANDROID_HOME/ndk/27.2.12479018"
           gradle -p mobile/android :app:assembleDebug
           cp mobile/android/app/build/outputs/apk/debug/app-debug.apk Tini-Android-arm64.apk
